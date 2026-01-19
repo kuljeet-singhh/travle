@@ -2,37 +2,153 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+html, body {
+    margin: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.container {
+    margin: 45px 40px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+
+header {
+    background: #F55A5A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    height: 55px;
+}
+/* .journal-entry{
+    display: flex;
+    margin: 3rem;
+}
+.marker{
+width: 7px;
+margin-right: 4px;
+}
+
+.main-image-container{
+    max-width: 125px;
+    height: 168px;
+    overflow: hidden;
+    border-radius: 5px;
+    flex-shrink: 0;
+    margin-right: 19px;
+}
+.main-image{
+       height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.country {
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    margin-right: 12px;
+}
+
+.info-container a{
+  color: #2B283A;
+font-size: 0.7rem;
+}
+.a:visited{
+      color: #918E9B;
+}
+.h2{
+    margin-top: 7px;
+    margin-bottom: 17px;
+}
+.trip-dates{
+    font-weight: bold;
+}
+.entry-text{
+      line-height: 1.5;
+    font-size: 0.8rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;  
+    overflow: hidden;
+ 
+}
+ */
+.journal-entry {
+  display: flex;
+  gap: 20px;
+  padding: 18px;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE SECTION */
+.main-image-container {
+  min-width: 160px;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INFO SECTION */
+.info-container {
   display: flex;
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.country {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #f55a5a;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.info-container a {
+  font-size: 0.85rem;
+  color: #918e9b;
+  text-decoration: underline;
+  margin-bottom: 8px;
+}
+
+.info-container a:hover {
+  color: #f55a5a;
+}
+
+.entry-title {
+  font-size: 1.5rem;
+  margin: 6px 0 10px;
+  color: #2b283a;
+}
+
+.trip-dates {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2b283a;
+  margin-bottom: 10px;
+}
+
+.entry-text {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #4a4a4a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .journal-entry {
+    flex-direction: column;
   }
-  to {
-    transform: rotate(360deg);
+
+  .main-image-container {
+    width: 100%;
+    height: 200px;
   }
 }
